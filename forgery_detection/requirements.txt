@@ -1,0 +1,17 @@
+torch
+torchvision
+numpy
+pandas
+opencv-python
+scikit-image
+matplotlib
+jupyter
+
+# Additional libraries used by the notebook
+Pillow
+albumentations
+tqdm
+seaborn
+scikit-learn
+segmentation-models-pytorch
+
